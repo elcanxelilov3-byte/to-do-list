@@ -1,0 +1,65 @@
+
+
+body{
+     background: linear-gradient(135deg, blue, purple, pink);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+
+h1{
+    text-align:center;
+    color: bisque;
+    margin-bottom:20px;
+    font-size:34px;
+}
+
+.todo-box{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+}
+
+.top{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.top input{
+    flex:1;
+    padding:12px;
+    border: 3px;
+    border-radius:8px;
+    font-size:15px;
+}
+
+.top button{
+    padding:12px 18px;
+    border:none;
+    background:#2f67d8;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    
+}
+
+.top button:hover{
+    background:#1f4fb5;
+}
+
+.list{
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+}
+
+.item{
+    background:#dff1f3;
+    padding:12px;
+    border-radius:8px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;}
